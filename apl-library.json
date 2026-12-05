@@ -1,0 +1,20 @@
+{
+  "name": "twelvedata",
+  "package": "twelvedata",
+  "version": "1.0.0",
+  "title": "مكتبة twelvedata — مكتبة twelvedata للغة APL للغة APL",
+  "description": "مكتبة twelvedata للغة APL. كلمات عربية للغة APL تلف حزمة twelvedata.",
+  "entry": "twelvedata_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "twelvedata"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "twelvedata"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-twelvedata"
+}
