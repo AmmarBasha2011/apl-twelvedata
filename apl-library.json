@@ -3,7 +3,7 @@
  "package": "twelvedata",
  "version": "1.0.0",
  "title": "مكتبة twelvedata للغة APL",
- "description": "مكتبة twelvedata للغة APL. كلمات عربية للغة APL تلف حزمة twelvedata.",
+ "description": "بيانات الأسواق المالية من Twelve Data بأسماء عربية: الأسعار والرسم.",
  "entry": "twelvedata_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
